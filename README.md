@@ -2,7 +2,7 @@
 This project was created during my OCR Computer Science NEA. It is intentionally kept simple due to most of the marks during the project being allocated to it's documentation. Despite not achieving some of it's initial objectives this project achieved a 100% of the marks possible due to the large documentation created with it, available on request.
 
 <h3><b>NOTE: This program was created before AI was capable of programming effectively, each line was thus written by hand by me when I was in Year 12. Due to this, the GUI is a bit choppy</b></h3>
-
+If you would like to run this program, simply press run in login.py
 <h2>What does this program do?</h2>
 <p>This is a simple program, made using tkinter, that acts as a personal time manager, with relevant dialogue boxes created within it's GUI to potentially include a team-management component. The user is greeted with a login page (below), which requires a username and password. The program keeps track of entered attempts, and is fully capable of locking the user out if needed.</p>
 
